@@ -3,8 +3,8 @@ function Card(props){
     return(
         <>
         <div className="box">
-            <h1>{props.name} </h1>
             <img src={props.image} alt=""/>
+            <h3>{props.name}</h3>
             <h2>{props.price}</h2>
         </div>
         </>
