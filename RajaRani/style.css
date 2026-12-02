@@ -1,0 +1,311 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:  #d6ad60;
+}
+body{
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #090909, #24101a, #3b1728);
+}
+header{
+    height: 80px;
+    width: 100%;
+    background: linear-gradient(135deg, #1a1015, #57263b, #24101a);
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 1;
+    header{
+    background: linear-gradient(135deg, #1a1015, #57263b, #24101a);
+    border-bottom: 2px solid #a77b36;
+
+}
+}
+h1{
+    font-size: 35px;
+    padding: 18px;
+    color:  #d6ad60;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+ul{
+    display: flex;
+    gap: 80px;
+    font-size: 25px;
+    font-weight:500;
+    list-style-type: none;
+    padding: 18px;
+    
+}
+ul li a{
+    text-decoration: none;
+}
+ul li a:hover{
+    color: darkgoldenrod;
+    cursor: pointer;
+}
+#home{
+    height: 90vh;
+    width: 100%;
+    background-color: yellow;
+}
+video{
+    height: 100%;
+    width: 100%;
+    background-color: violet;
+    object-fit: cover;
+}
+#about {
+    height: auto;
+    min-height: 600px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+    background: linear-gradient(120deg, #1b1015, #4b1d30);
+}
+
+.abouttitle {
+    text-align: center;
+    width: 100%;
+    font-size: 35px;
+    padding: 20px;
+}
+.poster{
+    height: 450px;
+    width: 300px;
+   /* background-color: green;*/
+    border-radius: 20px;
+}
+.info{
+    height: 450px;
+    width: 450px;
+    /*background-color: violet;*/
+    border-radius: 20px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.poster:hover{
+    box-shadow: 0 0 30px blueviolet;
+    border-radius: 20px;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    padding: 5px;
+
+}
+p{
+    padding: 5px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: ghostwhite;
+}
+h3{
+    padding: 10px;
+    font-size: 15px;
+    color: ghostwhite;
+}
+#cast{
+    min-height: 900px;
+    height: auto;
+    width: 100%;
+    /*background-color: hotpink;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 40px;
+    background: linear-gradient(135deg, #141414, #38202a, #1a1015);
+}
+.casttitle{
+    width: 100%;
+    text-align: center;
+    font-size: 35px;
+   
+}
+.actor{
+    height: 400px;
+    width: 300px;
+    /*background-color: white;*/
+    background: linear-gradient(145deg, #292020, #4a2934);
+    border: 1px solid #a77b52;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+.pics{
+    height: 60%;
+    width: 100%;
+    background-color: green;
+    position: relative;
+}
+.bp{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+}
+.pics:hover .bp{
+    opacity: 1;
+    transition: 1s;
+}
+h3{
+    text-align: center;
+    padding-top: 5px;
+}
+button{
+    height: 40px;
+    width: 100%;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background-color: black;
+}
+#songs{
+    min-height: 900px;
+    width: 100%;
+    /*background-color: lightpink;*/
+    padding: 30px;
+    background: linear-gradient(135deg, #1a1015, #57263b, #24101a);
+}
+
+#songs h2{
+    text-align: center;
+    font-size: 35px;
+    padding: 20px;
+}
+
+.song-container{
+    display: grid;
+    grid-template-columns: repeat(3, 320px);
+    justify-content: center;
+    column-gap: 35px;
+    row-gap: 40px;
+    padding: 30px;
+}
+
+.song-card {
+    width: 320px;
+    height: auto;
+    min-height: 430px;
+    background: linear-gradient(145deg, #292020, #4a2934);
+    border: 1px solid #a77b36;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+.song-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.song-card h3 {
+    color: #d6ad60;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.song-card audio {
+    width: 90%;
+    margin: 10px auto;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    height: 38px;
+    background: linear-gradient(90deg, #a77b36, #e0bd75);
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 10px;
+    margin: 10px auto 20px;
+}
+.download-btn:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+#footer {
+    width: 100%;
+    min-height: 300px;
+    background: linear-gradient(135deg, #090909, #29121e);
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 2px solid #a77b36;
+}
+
+#footer h2 {
+    color: #d6ad60;
+    font-size: 35px;
+    letter-spacing: 3px;
+    padding: 10px;
+}
+
+.footer-text {
+    color: #f5e9dc;
+    font-size: 17px;
+    margin: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px;
+}
+
+.social-icons a {
+    color: #d6ad60;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: white;
+    transform: translateY(-5px);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 25px;
+}
+
+.footer-links a {
+    color: #f5e9dc;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.footer-links a:hover {
+    color: #d6ad60;
+}
+
+.copyright {
+    color: #bdaeb3;
+    font-size: 14px;
+    margin-top: 25px;
+    border-top: 1px solid #60404a;
+    padding-top: 20px;
+}
