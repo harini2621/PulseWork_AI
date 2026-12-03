@@ -10,7 +10,7 @@ let productSchema = mongoose.Schema({
     name:{
         type:String,
         required:[true,"Please give the name for product"],
-        min:[2,"Please make it 2 char"]
+        minlength:[2,"Please make it 2 char"]
     },
     price:{
         type:Number,
@@ -36,7 +36,7 @@ let recipeSchema = mongoose.Schema({
     name:{
         type:String,
         required:[true,"Please give the name for recipe"],
-        min:[2,"Please make it 2 char"]
+        minlength:[2,"Please make it 2 char"]
     },
     ingredients:{
         type:[String],
@@ -94,10 +94,7 @@ app.delete("/products",(req,res)=>{
     res.end("Deleting the product")
 })
 
-
-//get all recipes
 app.get("/recipes",(req,res)=>{
-    //res.send("Loading all Recipes")
     recipeModel.find()
     .then((data)=>{
         res.send(data)
@@ -107,7 +104,6 @@ app.get("/recipes",(req,res)=>{
     })
 })
 
-//create new recipes
 app.post("/recipes",(req,res)=>{
     let body = req.body;
     recipeModel.create(body)
